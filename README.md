@@ -57,14 +57,14 @@ The app currently manages products with fields such as name, description, price,
 
 ## API Endpoints
 
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| `GET` | `/` | Welcome route |
-| `GET` | `/products` | Get all products |
-| `GET` | `/product/{id}` | Get a product by ID |
-| `POST` | `/products` | Add a new product |
-| `PUT` | `/products/{id}` | Update an existing product |
-| `DELETE` | `/products?id={id}` | Delete a product by ID |
+| Method   | Endpoint            | Description                |
+| -------- | ------------------- | -------------------------- |
+| `GET`    | `/`                 | Welcome route              |
+| `GET`    | `/products`         | Get all products           |
+| `GET`    | `/product/{id}`     | Get a product by ID        |
+| `POST`   | `/products`         | Add a new product          |
+| `PUT`    | `/products/{id}`    | Update an existing product |
+| `DELETE` | `/products?id={id}` | Delete a product by ID     |
 
 ## Getting Started
 
@@ -90,11 +90,7 @@ pip install fastapi uvicorn sqlalchemy psycopg2-binary pydantic
 
 ### 4. Configure PostgreSQL
 
-Create a PostgreSQL database named `FastAPI`, then update the connection string in `database.py` if your username, password, host, port, or database name is different.
-
-```python
-db_url = "postgresql://postgres:root123@localhost:5432/FastAPI"
-```
+Create a PostgreSQL database, then update the connection string in `database.py` if your username, password, host, port, or database name is different.
 
 ### 5. Run the Backend
 
