@@ -90,7 +90,7 @@ pip install fastapi uvicorn sqlalchemy psycopg2-binary pydantic
 
 ### 4. Configure PostgreSQL
 
-Create a PostgreSQL database, then update the connection string in `database.py` if your username, password, host, port, or database name is different.
+Create a PostgreSQL database, then update the connection string if your username, password, host, port, or database name is different.
 
 ### 5. Run the Backend
 
